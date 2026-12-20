@@ -392,3 +392,170 @@
     padding: 16px;
   }
 }
+
+/* =====================================
+   ARC INTERIORS - PREMIUM BRAND FINISH
+===================================== */
+
+:root {
+  --arc-ivory: #f6f2eb;
+  --arc-beige: #e5d8c5;
+  --arc-bronze: #947957;
+  --arc-charcoal: #302b25;
+}
+
+/* ARC Difference */
+.feature-band {
+  background: #302b25;
+  padding: 100px 0;
+}
+
+.feature-inner h2,
+.final-cta h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.feature-inner h2 em,
+.final-cta h2 em {
+  color: #d8bd98;
+  font-weight: 400;
+}
+
+.feature-list b {
+  color: #d8bd98;
+}
+
+/* Process */
+.process {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.process .section-heading h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  color: var(--arc-charcoal);
+}
+
+.process .section-heading h2 em {
+  color: var(--arc-bronze);
+}
+
+.steps i {
+  border-color: var(--arc-bronze);
+  color: var(--arc-bronze);
+  background: var(--arc-ivory);
+}
+
+.steps:before {
+  background: #e3d8c9;
+}
+
+/* Customer Stories */
+.stories {
+  background: var(--arc-ivory);
+  padding: 100px 0;
+}
+
+.story-inner h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(35px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--arc-charcoal);
+}
+
+.story-inner h2 em {
+  color: var(--arc-bronze);
+}
+
+.story-inner p:not(.eyebrow) {
+  color: #777067;
+  line-height: 1.9;
+}
+
+.story-inner img {
+  height: 420px;
+  object-fit: cover;
+}
+
+/* Estimate Section */
+.estimate {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.estimate-art {
+  background: #eee7dc;
+}
+
+.estimate h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--arc-charcoal);
+}
+
+.estimate h2 em {
+  color: var(--arc-bronze);
+}
+
+/* Final CTA */
+.final-cta {
+  background: #75604a;
+  padding: 85px 0;
+}
+
+.final-cta h2 em {
+  color: #eadac5;
+}
+
+.final-cta .btn-white {
+  background: #f6f2eb;
+  color: #302b25;
+}
+
+/* Footer */
+.footer {
+  background: #25221e;
+  padding-top: 75px;
+}
+
+.footer h4 {
+  color: #e0c8a8;
+  letter-spacing: 2px;
+}
+
+.footer-grid > div:not(:first-child) > a:hover {
+  color: #e0c8a8;
+}
+
+/* Mobile refinements */
+@media (max-width: 760px) {
+  .feature-band,
+  .stories {
+    padding: 65px 0;
+  }
+
+  .process {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .story-inner img {
+    height: 270px;
+  }
+
+  .estimate {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .final-cta {
+    padding: 65px 0;
+  }
+}
