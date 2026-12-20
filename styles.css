@@ -296,3 +296,99 @@
     min-height: 85px;
   }
 }
+
+/* =====================================
+   ARC PREMIUM PORTFOLIO GALLERY
+===================================== */
+
+.ideas {
+  background: #f5f1ea;
+}
+
+.ideas .section-heading h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  color: #302a24;
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.gallery-card {
+  position: relative;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 5px 22px rgba(40, 32, 24, .06);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(40, 32, 24, .12);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 270px;
+  display: block;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-card > div {
+  padding: 20px 21px 23px;
+}
+
+.gallery-card span {
+  font-size: 10px;
+  color: #927553;
+  letter-spacing: 1.7px;
+  font-weight: 600;
+}
+
+.gallery-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 400;
+  color: #302a24;
+  margin: 9px 0 0;
+}
+
+.image-note {
+  font-size: 11px;
+  color: #898176;
+  margin-top: 25px;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .gallery-card img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card img {
+    height: 230px;
+  }
+
+  .gallery-card > div {
+    padding: 16px;
+  }
+}
