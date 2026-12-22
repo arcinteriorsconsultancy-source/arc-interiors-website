@@ -657,3 +657,38 @@ a.button:hover {
     scroll-behavior: auto !important;
   }
 }
+
+/* Scroll reveal animation */
+.arc-reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(.2,.7,.2,1);
+}
+
+.arc-reveal.arc-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered card animations */
+.arc-reveal:nth-child(2) {
+  transition-delay: 0.12s;
+}
+
+.arc-reveal:nth-child(3) {
+  transition-delay: 0.24s;
+}
+
+.arc-reveal:nth-child(4) {
+  transition-delay: 0.36s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arc-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
