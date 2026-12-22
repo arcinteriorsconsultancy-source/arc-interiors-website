@@ -786,3 +786,43 @@ body {
 .btn:hover::before {
   left: 140%;
 }
+
+/* ARC Logo - Improved Header Size */
+header .logo img,
+header .brand img,
+header img[alt*="ARC Interiors"] {
+  width: 190px;
+  height: 65px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* Mobile logo size */
+@media (max-width: 768px) {
+  header .logo img,
+  header .brand img,
+  header img[alt*="ARC Interiors"] {
+    width: 155px;
+    height: 55px;
+  }
+}
+
+/* ARC Logo - Improved Header Size */
+header .logo img,
+header .brand img,
+header img[alt*="ARC Interiors"] {
+  width: 190px;
+  height: 65px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* Mobile logo size */
+@media (max-width: 768px) {
+  header .logo img,
+  header .brand img,
+  header img[alt*="ARC Interiors"] {
+    width: 155px;
+    height: 55px;
+  }
+}
