@@ -559,3 +559,101 @@
     padding: 65px 0;
   }
 }
+
+/* =====================================
+   ARC PREMIUM WEBSITE ANIMATIONS
+===================================== */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero entrance animation */
+@keyframes arcFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-premium .section-heading,
+.hero-premium h1,
+.hero-premium p,
+.hero-premium .hero-content,
+.hero-premium .hero-form {
+  animation: arcFadeUp 1s ease both;
+}
+
+.hero-premium h1 {
+  animation-delay: 0.15s;
+}
+
+.hero-premium p {
+  animation-delay: 0.3s;
+}
+
+.hero-premium .hero-form {
+  animation-delay: 0.45s;
+}
+
+/* Premium card hover effects */
+.service-card,
+.gallery-card {
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.service-card:hover,
+.gallery-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.10);
+}
+
+/* Smooth image zoom */
+.service-card img,
+.gallery-card img {
+  transition: transform 0.7s cubic-bezier(.2,.7,.2,1);
+}
+
+.service-card:hover img,
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Button animation */
+button,
+.btn,
+a.button {
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+button:hover,
+.btn:hover,
+a.button:hover {
+  transform: translateY(-2px);
+}
+
+/* Section heading entrance */
+.section-heading {
+  animation: arcFadeUp 0.8s ease both;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
