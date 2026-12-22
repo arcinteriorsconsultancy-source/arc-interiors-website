@@ -1068,3 +1068,64 @@ header img[alt*="ARC Interiors"] {
     height: 220px;
   }
 }
+/* ARC WARRANTY DETAILS */
+.warranty-details {
+  padding: 75px 0;
+  background: #f8f5ef;
+}
+
+.warranty-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.warranty-grid > div {
+  background: #fff;
+  padding: 30px 22px;
+  border: 1px solid #e9e2d8;
+  text-align: center;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.warranty-grid > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.07);
+}
+
+.warranty-grid b {
+  display: block;
+  color: #b18a5a;
+  font-size: 27px;
+  margin-bottom: 14px;
+}
+
+.warranty-grid h3 {
+  font-size: 17px;
+  color: #292724;
+  margin: 0 0 10px;
+}
+
+.warranty-grid p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #77716b;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .warranty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .warranty-details {
+    padding: 55px 0;
+  }
+
+  .warranty-grid {
+    grid-template-columns: 1fr;
+  }
+}
