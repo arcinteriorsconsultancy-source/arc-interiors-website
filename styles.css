@@ -692,3 +692,36 @@ a.button:hover {
     transition: none;
   }
 }
+
+/* ARC INTERIORS - SCROLL REVEAL */
+
+document.addEventListener("DOMContentLoaded", function () {
+  const revealItems = document.querySelectorAll(
+    ".section-heading, .service-card, .gallery-card, .feature-band, .process-step, .story-card"
+  );
+
+  revealItems.forEach(function (item) {
+    item.classList.add("arc-reveal");
+  });
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("arc-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.15
+    });
+
+    revealItems.forEach(function (item) {
+      observer.observe(item);
+    });
+  } else {
+    revealItems.forEach(function (item) {
+      item.classList.add("arc-visible");
+    });
+  }
+});
