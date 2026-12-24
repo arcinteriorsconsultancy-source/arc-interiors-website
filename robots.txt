@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://arc-interiors-website.arcinteriorsconsultancy.workers.dev/sitemap.xml
