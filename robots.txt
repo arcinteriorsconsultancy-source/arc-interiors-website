@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://arc-interiors-website.arcinteriorsconsultancy.workers.dev/sitemap.xml
+Sitemap: https://arcinteriorsconsultancy.in/sitemap.xml
