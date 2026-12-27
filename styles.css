@@ -1010,21 +1010,22 @@ header img[alt*="ARC Interiors"] {
 }
 
 .process-step-visual {
-  min-height: 190px;
+  min-height: 210px;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
-  background: linear-gradient(135deg, #eee7dc, #f8f5ef 58%, #e6ded1);
-  color: #9a774d;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 48%, #fffdf9 0, #f4eee4 58%, #e9e0d3 100%);
+  color: #a17c50;
 }
 
 .process-step-visual::after {
   content: "";
   position: absolute;
-  width: 118px;
-  height: 118px;
-  border: 1px solid rgba(154,119,77,.28);
+  width: 142px;
+  height: 142px;
+  border: 1px solid rgba(161,124,80,.22);
   border-radius: 50%;
 }
 
@@ -1038,11 +1039,16 @@ header img[alt*="ARC Interiors"] {
   color: #9a774d;
 }
 
-.process-step-visual b {
-  font-family: "DM Sans", sans-serif;
-  font-size: 64px;
-  font-weight: 400;
-  line-height: 1;
+.process-step-visual svg {
+  position: relative;
+  z-index: 1;
+  width: 92px;
+  height: 92px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .process-step-content {
@@ -1089,7 +1095,12 @@ header img[alt*="ARC Interiors"] {
   }
 
   .process-step-visual {
-    min-height: 170px;
+    min-height: 180px;
+  }
+
+  .process-step-visual svg {
+    width: 82px;
+    height: 82px;
   }
 }
 /* ARC WARRANTY DETAILS */
