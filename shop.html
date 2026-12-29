@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f2eb">
+  <meta name="description" content="Discover ARC Furniture collections: Italian contemporary and Scandinavian-inspired sofas designed for modern homes. Made-to-order furniture enquiries in Mumbai, Thane and Navi Mumbai.">
+  <link rel="canonical" href="https://arcinteriorsconsultancy.in/shop.html">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" href="/arc-favicon-small.png?v=3" sizes="512x512">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Shop Furniture | ARC Italia & ARC Nordic</title>
+  <style>
+    :root{--shop-ivory:#f6f2eb;--shop-sand:#e5d8c5;--shop-brown:#927553;--shop-ink:#302b25}
+    body{background:#fff}
+    .shop-hero{background:var(--shop-ivory);padding:76px 0 70px}
+    .shop-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+    .shop-kicker,.collection-kicker{font-size:10px;letter-spacing:2.5px;font-weight:700;color:var(--shop-brown)}
+    .shop-hero h1{font:400 clamp(42px,5.4vw,68px)/1.08 Georgia,serif;color:var(--shop-ink);letter-spacing:-1.5px;margin:18px 0}
+    .shop-hero h1 em{color:var(--shop-brown);font-weight:400}
+    .shop-hero-copy{font-size:15px;line-height:1.9;color:#71695f;max-width:540px}
+    .shop-hero-art{min-height:350px;position:relative;overflow:hidden;background:linear-gradient(140deg,#d7c9b6,#eee7dc 50%,#b9a58d);display:flex;align-items:center;justify-content:center}
+    .shop-hero-art:before{content:"";position:absolute;width:72%;height:45%;bottom:17%;left:14%;border-radius:48% 48% 18% 18%;background:linear-gradient(160deg,#eee7dc,#b7a58f);box-shadow:0 28px 38px #55432c35}
+    .shop-hero-art:after{content:"";position:absolute;width:66%;height:20%;bottom:12%;left:17%;border-radius:50%;background:#6e5d4b;opacity:.18;filter:blur(15px)}
+    .art-label{position:absolute;z-index:2;left:22px;bottom:20px;color:#5c4c3c;font-size:9px;letter-spacing:2px;font-weight:700}
+    .shop-hero-note{font-size:10px;color:#8b8175;margin-top:12px}
+    .shop-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+    .shop-btn{display:inline-flex;padding:13px 20px;background:var(--shop-ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.6px}
+    .shop-btn.outline{background:transparent;border:1px solid #b7a58f;color:var(--shop-ink)}
+    .shop-intro{padding:78px 0 30px}
+    .shop-intro .section-heading{margin-bottom:25px}
+    .collection-section{padding:48px 0 78px}
+    .collection-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:25px}
+    .collection-head h2{font:400 clamp(30px,3.6vw,43px)/1.2 Georgia,serif;margin:8px 0;color:var(--shop-ink)}
+    .collection-head p{max-width:430px;color:#7c746a;font-size:12px;line-height:1.8;margin:0}
+    .collection-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .collection-card{position:relative;min-height:290px;padding:30px;background:#eee8de;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+    .collection-card:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#d8c9b4,#f2ece3 55%,#b8a48b)}
+    .collection-card.nordic:before{background:linear-gradient(135deg,#dfe0d9,#f2f1eb 55%,#c2c7bc)}
+    .collection-shape{position:absolute;width:68%;height:43%;left:16%;top:20%;border-radius:48% 48% 14% 14%;background:linear-gradient(150deg,#e9e1d5,#a9957d);box-shadow:0 22px 30px #44362224}
+    .nordic .collection-shape{background:linear-gradient(150deg,#f2f0e9,#b8b8a9)}
+    .collection-shape:before{content:"";position:absolute;left:8%;right:8%;height:68%;top:-38%;border-radius:50% 50% 15% 15%;background:inherit;filter:brightness(1.06)}
+    .collection-content{position:relative;z-index:1;max-width:370px}
+    .collection-content span{font-size:9px;letter-spacing:2px;font-weight:700;color:#65523d}
+    .collection-content h3{font:400 32px Georgia,serif;color:#302b25;margin:7px 0}
+    .collection-content p{font-size:11px;color:#5f584f;line-height:1.7;margin:0 0 13px}
+    .collection-content a{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#55432f;border-bottom:1px solid #8c775d;padding-bottom:4px}
+    .catalog{background:#f8f6f2;padding:82px 0}
+    .catalog-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+    .catalog-top h2{font:400 clamp(30px,3.6vw,43px) Georgia,serif;color:var(--shop-ink);margin:7px 0}
+    .catalog-top p{font-size:12px;color:#7d756b;max-width:460px;line-height:1.8;margin:0}
+    .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .product-card{background:#fff;border:1px solid #ebe5dc}
+    .product-art{height:190px;position:relative;overflow:hidden;background:linear-gradient(145deg,#e9e1d5,#f5f1ea)}
+    .product-art.nordic-art{background:linear-gradient(145deg,#e5e6df,#f4f4ef)}
+    .sofa-shape{position:absolute;left:14%;right:14%;bottom:25%;height:37%;border-radius:22px 22px 10px 10px;background:linear-gradient(160deg,#e6ddcf,#b6a58f);box-shadow:0 13px 18px #4c3c2a25}
+    .sofa-shape:before{content:"";position:absolute;left:5%;right:5%;height:72%;top:-48%;border-radius:18px 18px 8px 8px;background:inherit;box-shadow:inset 0 -3px 8px #6b59421c}
+    .sofa-shape:after{content:"";position:absolute;left:7%;right:7%;bottom:-10px;height:10px;background:#75634e;border-radius:2px}
+    .nordic-art .sofa-shape{background:linear-gradient(160deg,#e9e9df,#b8b9ad);border-radius:7px}
+    .nordic-art .sofa-shape:before{border-radius:7px}
+    .product-tag{position:absolute;top:13px;left:13px;background:#fffdf9;color:#786448;padding:6px 8px;font-size:8px;letter-spacing:1px;font-weight:700}
+    .product-info{padding:18px}
+    .product-collection{font-size:8px;letter-spacing:1.6px;color:#927553;font-weight:700}
+    .product-info h3{font:400 18px/1.3 Georgia,serif;color:#302b25;margin:7px 0}
+    .product-info p{font-size:10px;color:#81796f;line-height:1.7;min-height:50px;margin:0 0 12px}
+    .product-status{display:block;font-size:9px;color:#7b6c57;margin-bottom:13px}
+    .product-info a{display:block;text-align:center;background:#302b25;color:white;padding:11px;font-size:9px;font-weight:700;letter-spacing:.8px;text-transform:uppercase}
+    .product-info a:hover{background:#927553}
+    .made-to-order{padding:75px 0;background:#302b25;color:#fff}
+    .made-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .made-to-order h2{font:400 clamp(32px,4vw,46px)/1.15 Georgia,serif;margin:10px 0 17px}
+    .made-to-order p{font-size:12px;color:#d1c9bd;line-height:1.9;max-width:540px}
+    .made-points{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .made-points div{border:1px solid #ffffff2b;padding:18px;font-size:10px;color:#e4ddd3}
+    .made-points b{display:block;color:#d8c1a0;font-size:19px;margin-bottom:5px}
+    .shop-disclaimer{font-size:10px;color:#8d857b;text-align:center;padding:22px 0 0}
+    @media(max-width:900px){.product-grid{grid-template-columns:repeat(2,1fr)}.shop-hero-grid{gap:28px}.shop-hero-art{min-height:290px}}
+    @media(max-width:650px){.shop-hero{padding:52px 0}.shop-hero-grid,.made-grid{grid-template-columns:1fr}.shop-hero-art{min-height:230px}.collection-head,.catalog-top{display:block}.collection-head p,.catalog-top p{margin-top:10px}.collection-grid{grid-template-columns:1fr}.collection-card{min-height:270px}.product-grid{grid-template-columns:repeat(2,1fr);gap:11px}.product-art{height:145px}.product-info{padding:12px}.product-info h3{font-size:15px}.product-info p{font-size:9px;min-height:58px}.made-points{gap:8px}.made-points div{padding:13px}}
+    @media(max-width:390px){.product-grid{grid-template-columns:1fr}.product-art{height:200px}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="ARC Interiors home"><img src="arc-logo.png" alt="ARC Interiors — Designing spaces, defining lifestyles"></a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html#ideas">Design Ideas</a><a href="index.html#services">Interiors</a><a href="index.html#wardrobes">Wardrobes</a><a href="index.html#consultancy">Consultancy</a><a href="index.html#process">How It Works</a><a href="shop.html" aria-current="page">Shop Furniture</a><a href="blog.html">Blog &amp; Ideas</a>
+  </nav>
+  <div class="header-actions"><a class="phone" href="tel:+918169476990">+91 81694 76990</a><a class="btn btn-small" href="https://wa.me/918169476990?text=Hello%20ARC%2C%20I%27d%20like%20to%20enquire%20about%20furniture." target="_blank" rel="noopener">Enquire Now</a></div>
+</header>
+<main>
+<section class="shop-hero">
+  <div class="wrap shop-hero-grid">
+    <div>
+      <p class="shop-kicker">THE ARC FURNITURE EDIT</p>
+      <h1>Furniture with a sense of <em>belonging.</em></h1>
+      <p class="shop-hero-copy">Discover considered furniture designs shaped by international influences, thoughtful proportions and the way modern homes are lived in.</p>
+      <div class="shop-actions"><a class="shop-btn" href="#collections">EXPLORE COLLECTIONS ↘</a><a class="shop-btn outline" href="#sofas">VIEW SOFA DESIGNS</a></div>
+      <p class="shop-hero-note">Launching digitally first · Made-to-order enquiries for Mumbai, Thane &amp; Navi Mumbai</p>
+    </div>
+    <div><div class="shop-hero-art" role="img" aria-label="Abstract illustration representing a contemporary sofa design"><span class="art-label">A NEW WAY TO LIVE WITH DESIGN</span></div><p class="shop-hero-note">Illustrative design visual — not a photograph of a stocked product.</p></div>
+  </div>
+</section>
+<section class="shop-intro wrap" id="collections">
+  <div class="section-heading centered"><p class="eyebrow">TWO DISTINCT DESIGN DIRECTIONS</p><h2>Find your <em>design language.</em></h2><p>Two curated collections, each with its own character — created to bring considered design into everyday homes.</p></div>
+  <div class="collection-grid">
+    <article class="collection-card"><div class="collection-shape"></div><div class="collection-content"><span>COLLECTION 01</span><h3>ARC Italia</h3><p>Italian contemporary — sculptural silhouettes, refined details and confident, inviting forms.</p><a href="#sofas">DISCOVER ITALIA ↗</a></div></article>
+    <article class="collection-card nordic"><div class="collection-shape"></div><div class="collection-content"><span>COLLECTION 02</span><h3>ARC Nordic</h3><p>Scandinavian simplicity — warm natural tones, functional forms and understated comfort.</p><a href="#sofas">DISCOVER NORDIC ↗</a></div></article>
+  </div>
+</section>
+<section class="catalog" id="sofas">
+  <div class="wrap">
+    <div class="catalog-top"><div><p class="eyebrow">FIRST CATEGORY · SOFAS</p><h2>Designed around the way you live.</h2></div><p>Our opening sofa edit is being developed for compact, standard and spacious living rooms, with apartment-friendly proportions in mind.</p></div>
+    <div class="product-grid">
+      <article class="product-card"><div class="product-art"><span class="product-tag">CONCEPT DEVELOPED</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Signature Curved Sofa</h3><p>A soft, sculptural profile with practical proportions for contemporary living rooms.</p><span class="product-status">Digital concept ready · Specifications under review</span><a href="https://wa.me/918169476990?text=Hello%20ARC%2C%20please%20share%20details%20about%20the%20ARC%20Italia%20Signature%20Curved%20Sofa." target="_blank" rel="noopener">ENQUIRE ABOUT THIS DESIGN ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Modern 3-Seater</h3><p>A clean-lined everyday sofa with a balanced, contemporary presence.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20Modern%203-Seater%20Sofa." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>L-Shaped Sectional</h3><p>A generous modular seating idea for larger family and entertaining spaces.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20L-Shaped%20Sectional." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Designer 2-Seater</h3><p>A compact statement piece for smaller apartments and intimate spaces.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20Designer%202-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic 3-Seater</h3><p>Warm minimalism and relaxed comfort for the modern family home.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%203-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic 2-Seater</h3><p>A lighter, space-conscious design with simple and timeless lines.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%202-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic L-Shaped</h3><p>Flexible family seating with a calm Scandinavian design language.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%20L-Shaped%20Sofa." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><div class="sofa-shape"></div></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic Sofa Bed</h3><p>A versatile concept for homes where every square foot matters.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%20Sofa%20Bed." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+    </div>
+    <p class="shop-disclaimer">Product visuals are illustrative design placeholders. Designs, dimensions, materials, availability, pricing and production feasibility will be confirmed before any order is accepted.</p>
+  </div>
+</section>
+<section class="made-to-order">
+  <div class="wrap made-grid">
+    <div><p class="shop-kicker" style="color:#d8c1a0">A MORE CONSIDERED WAY TO BUY</p><h2>Designed first.<br>Made for your home.</h2><p>ARC is developing this collection digitally before committing to physical stock or display samples. Once a design is finalised and manufacturer details are verified, selected pieces will be offered on a made-to-order basis.</p><p>At this stage, enquiries help us understand the designs, sizes and finishes you would like to see first.</p><a class="shop-btn" href="https://wa.me/918169476990?text=Hello%20ARC%2C%20I%27d%20like%20to%20register%20interest%20in%20your%20furniture%20collection." target="_blank" rel="noopener">TELL US WHAT YOU'RE LOOKING FOR ↗</a></div>
+    <div class="made-points"><div><b>01</b>Original design direction</div><div><b>02</b>Dimensions planned for real homes</div><div><b>03</b>Material and finish options</div><div><b>04</b>Manufacturer review before launch</div></div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><img src="arc-logo.png" alt="ARC Interiors logo"><p>Designing spaces, defining lifestyles. Thoughtful interiors for the way you live.</p></div><div><h4>QUICK LINKS</h4><a href="index.html">Home</a><a href="index.html#ideas">Design Ideas</a><a href="shop.html">Shop Furniture</a><a href="blog.html">Blog &amp; Ideas</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a></div><div><h4>COLLECTIONS</h4><a href="#collections">ARC Italia</a><a href="#collections">ARC Nordic</a><a href="#sofas">Sofa Collection</a></div><div class="footer-contact"><h4>CONTACT</h4><a href="tel:+918169476990">✆ &nbsp;+91 81694 76990</a><a href="mailto:arcinteriorsconsultancy@gmail.com">✉ &nbsp;arcinteriorsconsultancy@gmail.com</a><a class="btn" href="https://wa.me/918169476990?text=Hello%20ARC%20Interiors%2C%20I%27d%20like%20to%20enquire." target="_blank" rel="noopener">Chat on WhatsApp ↗</a><p>ARC Interiors &amp; Consultancy</p><p class="service-area">Mumbai · Thane · Navi Mumbai</p></div></div><div class="wrap copyright"><span>© <span id="year"></span> ARC Interiors &amp; Consultancy. All rights reserved.</span><span>Designing spaces, defining lifestyles.</span></div></footer>
+<a class="whatsapp" href="https://wa.me/918169476990?text=Hello%20ARC%20Interiors%2C%20I%27d%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="Chat with ARC on WhatsApp">✆</a>
+<script src="script.js"></script>
+</body></html>
