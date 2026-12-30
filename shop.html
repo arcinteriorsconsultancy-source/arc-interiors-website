@@ -116,6 +116,23 @@
 @media(max-width:900px){.shop-hero-grid{min-height:500px}.shop-hero-art{min-height:500px}.shop-hero-grid>div:first-child{left:6%;right:6%}}
 @media(max-width:650px){.shop-hero-grid{min-height:480px}.shop-hero-art{min-height:480px}.shop-hero-grid>div:first-child{top:48%;padding:20px 0}.shop-hero h1{font-size:48px}.collection-card{min-height:300px}.product-art{height:175px}}
 </style>
+
+<style>
+/* Full-bleed campaign hero refinement */
+.shop-hero{width:100%;padding:0!important;margin:0;background:#29251f}
+.shop-hero-grid.wrap{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;min-height:620px}
+.shop-hero-grid>div:first-child{left:max(calc((100% - 1180px)/2),7%);right:auto;width:min(560px,42vw);max-width:560px}
+.shop-hero-art{min-height:620px;background-image:linear-gradient(90deg,rgba(25,22,19,.82) 0%,rgba(25,22,19,.58) 43%,rgba(25,22,19,.12) 100%),url('Residential_Living_Room_02.png');background-position:center 56%;background-size:cover}
+.shop-hero h1{font-size:clamp(50px,5.4vw,76px);line-height:1.04;margin:18px 0 20px}
+.shop-hero-copy{font-size:15px;line-height:1.85}
+.shop-hero .shop-btn{background:#e4cda9;color:#29251f;border:1px solid #e4cda9}
+.shop-hero .shop-btn.outline{background:rgba(35,31,26,.45);border:1px solid #f4ead9;color:#fff}
+.shop-hero .shop-btn:hover{background:#fff;color:#29251f}
+.shop-hero-art .art-label{right:36px;bottom:30px;left:auto}
+@media(max-width:900px){.shop-hero-grid.wrap{min-height:560px}.shop-hero-art{min-height:560px}.shop-hero-grid>div:first-child{left:7%;right:7%;width:auto;max-width:590px}}
+@media(max-width:650px){.shop-hero-grid.wrap{min-height:570px}.shop-hero-art{min-height:570px;background-position:58% center}.shop-hero-grid>div:first-child{left:25px;right:25px;width:auto;top:48%;padding:15px 0}.shop-hero h1{font-size:clamp(43px,11vw,55px)}.shop-hero-copy{font-size:13px}.shop-hero-art .art-label{right:16px;bottom:16px;font-size:8px}}
+</style>
+
 </head>
 <body>
 <header class="site-header">
