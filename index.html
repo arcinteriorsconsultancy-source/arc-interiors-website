@@ -12,6 +12,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+<style>
+/* ARC Furniture Studio homepage feature */
+.furniture-studio-feature{padding:34px 0 76px;background:#f5f1e9}
+.furniture-studio-banner{position:relative;min-height:430px;overflow:hidden;background:#544b40;color:#fff;display:flex;align-items:center}
+.furniture-studio-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,23,20,.78),rgba(25,23,20,.42) 48%,rgba(25,23,20,.08)),url('Residential_Living_Room_02.png') center 54%/cover no-repeat;transform:scale(1.01)}
+.furniture-studio-copy{position:relative;z-index:1;max-width:650px;padding:65px clamp(25px,7vw,90px)}
+.furniture-studio-copy .eyebrow{color:#e3cba8}
+.furniture-studio-copy h2{font:400 clamp(40px,5.5vw,68px)/1.08 Georgia,serif;letter-spacing:-1.2px;color:#fff;margin:15px 0}
+.furniture-studio-copy h2 em{color:#e3cba8}
+.furniture-studio-copy p:not(.eyebrow){max-width:500px;color:#f0ece5;font-size:14px;line-height:1.9}
+.furniture-studio-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.furniture-studio-links a{display:inline-flex;padding:14px 21px;background:#e3cba8;color:#28241f;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.furniture-studio-links a.secondary{background:transparent;border:1px solid #ffffffa6;color:#fff}
+.furniture-studio-caption{font-size:10px;color:#8a8176;margin:12px 0 0}
+@media(max-width:650px){.furniture-studio-feature{padding:20px 0 48px}.furniture-studio-banner{min-height:410px}.furniture-studio-copy{padding:45px 25px}.furniture-studio-copy h2{font-size:43px}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -91,7 +108,23 @@
     </form>
   </div>
 </section>
-<section class="trust-strip"><div class="wrap trust-grid"><div><b>100%</b><span>Transparent Pricing</span></div><div><b>14</b><span>Quality Checks</span></div><div><b>1</b><span>Dedicated Project Manager</span></div><div><b>10-Year</b><span>Workmanship Warranty*</span></div></div></section><section class="warranty-details section-soft">
+<section class="trust-strip"><div class="wrap trust-grid"><div><b>100%</b><span>Transparent Pricing</span></div><div><b>14</b><span>Quality Checks</span></div><div><b>1</b><span>Dedicated Project Manager</span></div><div><b>10-Year</b><span>Workmanship Warranty*</span></div></div></section>
+<section class="furniture-studio-feature" aria-labelledby="furniture-studio-title">
+  <div class="wrap">
+    <div class="furniture-studio-banner">
+      <div class="furniture-studio-copy">
+        <p class="eyebrow">A NEW CHAPTER FROM ARC</p>
+        <h2 id="furniture-studio-title">ARC Furniture<br><em>Studio Collection</em></h2>
+        <p>Discover original furniture concepts shaped by international design influences, thoughtful proportions and the way modern homes are lived in.</p>
+        <div class="furniture-studio-links">
+          <a href="shop.html">Explore the collection ↗</a>
+          <a class="secondary" href="shop.html#collections">Discover ARC Italia &amp; Nordic</a>
+        </div>
+      </div>
+    </div>
+    <p class="furniture-studio-caption">A selection of completed ARC interiors provides the setting for our new furniture studio. Collection designs are being developed separately.</p>
+  </div>
+</section><section class="warranty-details section-soft">
   <div class="wrap">
     <div class="section-heading centered">
       <p class="eyebrow">OUR COMMITMENT</p>
