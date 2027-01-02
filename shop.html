@@ -134,6 +134,45 @@
 @media(max-width:650px){.shop-hero-grid.wrap{min-height:570px}.shop-hero-art{min-height:570px;background-position:58% center}.shop-hero-grid>div:first-child{left:25px;right:25px;width:auto;top:48%;padding:15px 0}.shop-hero h1{font-size:clamp(43px,11vw,55px)}.shop-hero-copy{font-size:13px}.shop-hero-art .art-label{right:16px;bottom:16px;font-size:8px}}
 </style>
 
+<style>
+/* ARC product gallery and detail experience */
+.collection-card{isolation:isolate}
+.collection-card:before{z-index:-2}
+.collection-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;opacity:.94;transition:transform .7s ease}
+.collection-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(31,27,22,.83),rgba(31,27,22,.08) 75%);z-index:0}
+.collection-card.nordic:after{background:linear-gradient(0deg,rgba(31,32,28,.78),rgba(31,32,28,.06) 75%)}
+.collection-content{z-index:1}
+.collection-content span,.collection-content h3,.collection-content p,.collection-content a{color:#fff}
+.collection-card:hover .collection-photo{transform:scale(1.045)}
+.product-card{transition:transform .25s ease,box-shadow .25s ease;box-shadow:0 5px 20px #302b2508}
+.product-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #302b2518}
+.product-art{height:250px;background:#e8e1d7}
+.product-art .sofa-photo{transition:transform .45s ease}
+.product-card:hover .sofa-photo{transform:scale(1.035)}
+.product-details-trigger{display:inline-block;border:0;border-bottom:1px solid #a88c68;background:none;color:#765b3d;padding:0 0 5px;margin:0 0 14px;font:700 9px "DM Sans",sans-serif;letter-spacing:1px;cursor:pointer}
+.product-details-trigger:hover{color:#302b25}
+.product-info a{margin-top:0}
+.arc-product-modal{position:fixed;inset:0;z-index:10000;background:rgba(20,18,16,.76);display:none;align-items:center;justify-content:center;padding:22px}
+.arc-product-modal.is-open{display:flex}
+.arc-product-dialog{position:relative;width:min(980px,100%);max-height:min(88vh,850px);overflow:auto;background:#f8f6f1;display:grid;grid-template-columns:1.05fr .95fr;box-shadow:0 30px 90px #0005}
+.arc-product-close{position:absolute;z-index:2;right:14px;top:12px;width:40px;height:40px;border:0;border-radius:50%;background:#fff;color:#302b25;font-size:25px;cursor:pointer}
+.arc-product-visual{min-height:510px;background:#e8e1d7;display:flex;align-items:center;justify-content:center}
+.arc-product-visual img{width:100%;height:100%;max-height:650px;object-fit:contain;mix-blend-mode:multiply}
+.arc-product-copy{padding:54px 42px 38px}
+.arc-product-kicker{font-size:9px;letter-spacing:2px;color:#927553;font-weight:700}
+.arc-product-copy h2{font:400 38px/1.12 Georgia,serif;color:#302b25;margin:12px 0}
+.arc-product-copy>p{font-size:12px;line-height:1.85;color:#71695f}
+.arc-detail-label{font-size:9px;letter-spacing:1.5px;color:#927553;font-weight:700;margin:25px 0 10px}
+.arc-colours{display:flex;gap:10px;flex-wrap:wrap}
+.arc-colour{width:32px;height:32px;border-radius:50%;border:2px solid #f8f6f1;outline:1px solid #b9ad9d;cursor:pointer}
+.arc-colour[aria-pressed="true"]{outline:2px solid #302b25;outline-offset:3px}
+.arc-selected-colour{font-size:10px;color:#756c61;margin:12px 0 0}
+.arc-dimensions{font-size:11px;line-height:1.8;color:#625b52;background:#eee9e1;padding:14px 16px}
+.arc-modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.arc-modal-actions a{display:inline-flex;padding:13px 17px;background:#302b25;color:white;font-size:9px;font-weight:700;letter-spacing:.8px}
+.arc-modal-actions a.secondary{background:transparent;border:1px solid #a99478;color:#302b25}
+@media(max-width:700px){.arc-product-modal{padding:10px}.arc-product-dialog{grid-template-columns:1fr;max-height:94vh}.arc-product-visual{min-height:260px;height:34vh}.arc-product-visual img{max-height:34vh}.arc-product-copy{padding:26px 22px}.arc-product-copy h2{font-size:30px}.arc-product-close{right:10px;top:10px}.product-art{height:190px}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -160,24 +199,24 @@
 <section class="shop-intro wrap" id="collections">
   <div class="section-heading centered"><p class="eyebrow">TWO DISTINCT DESIGN DIRECTIONS</p><h2>Find your <em>design language.</em></h2><p>Two curated collections, each with its own character — created to bring considered design into everyday homes.</p></div>
   <div class="collection-grid">
-    <article class="collection-card"><div class="collection-shape"></div><div class="collection-content"><span>COLLECTION 01</span><h3>ARC Italia</h3><p>Italian contemporary — sculptural silhouettes, refined details and confident, inviting forms.</p><a href="#sofas">DISCOVER ITALIA ↗</a></div></article>
-    <article class="collection-card nordic"><div class="collection-shape"></div><div class="collection-content"><span>COLLECTION 02</span><h3>ARC Nordic</h3><p>Scandinavian simplicity — warm natural tones, functional forms and understated comfort.</p><a href="#sofas">DISCOVER NORDIC ↗</a></div></article>
+    <article class="collection-card"><img class="collection-photo" src="01_ARC_Italia_Signature_Curved_Sofa.jpg" alt="ARC Italia sofa concept"><div class="collection-content"><span>COLLECTION 01</span><h3>ARC Italia</h3><p>Italian contemporary — sculptural silhouettes, refined details and confident, inviting forms.</p><a href="#sofas">DISCOVER ITALIA ↗</a></div></article>
+    <article class="collection-card nordic"><img class="collection-photo" src="05_ARC_Nordic_3_Seater.jpg" alt="ARC Nordic sofa concept"><div class="collection-content"><span>COLLECTION 02</span><h3>ARC Nordic</h3><p>Scandinavian simplicity — warm natural tones, functional forms and understated comfort.</p><a href="#sofas">DISCOVER NORDIC ↗</a></div></article>
   </div>
 </section>
 <section class="catalog" id="sofas">
   <div class="wrap">
     <div class="catalog-top"><div><p class="eyebrow">FIRST CATEGORY · SOFAS</p><h2>Designed around the way you live.</h2></div><p>Our opening sofa edit is being developed for compact, standard and spacious living rooms, with apartment-friendly proportions in mind.</p></div>
     <div class="product-grid">
-      <article class="product-card"><div class="product-art"><span class="product-tag">CONCEPT DEVELOPED</span><img class="sofa-photo" src="01_ARC_Italia_Signature_Curved_Sofa.jpg" alt="ARC Italia Signature Curved Sofa concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Signature Curved Sofa</h3><p>A soft, sculptural profile with practical proportions for contemporary living rooms.</p><span class="product-status">Digital concept ready · Specifications under review</span><a href="https://wa.me/918169476990?text=Hello%20ARC%2C%20please%20share%20details%20about%20the%20ARC%20Italia%20Signature%20Curved%20Sofa." target="_blank" rel="noopener">ENQUIRE ABOUT THIS DESIGN ↗</a></div></article>
-      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="02_ARC_Italia_Modern_3_Seater.jpg" alt="ARC Italia Modern 3 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Modern 3-Seater</h3><p>A clean-lined everyday sofa with a balanced, contemporary presence.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20Modern%203-Seater%20Sofa." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
-      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="03_ARC_Italia_L_Shaped_Sectional.jpg" alt="ARC Italia L Shaped Sectional concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>L-Shaped Sectional</h3><p>A generous modular seating idea for larger family and entertaining spaces.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20L-Shaped%20Sectional." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
-      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="04_ARC_Italia_Designer_2_Seater.jpg" alt="ARC Italia Designer 2 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Designer 2-Seater</h3><p>A compact statement piece for smaller apartments and intimate spaces.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20Designer%202-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
-      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="05_ARC_Nordic_3_Seater.jpg" alt="ARC Nordic 3 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic 3-Seater</h3><p>Warm minimalism and relaxed comfort for the modern family home.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%203-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
-      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="06_ARC_Nordic_2_Seater.jpg" alt="ARC Nordic 2 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic 2-Seater</h3><p>A lighter, space-conscious design with simple and timeless lines.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%202-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
-      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="07_ARC_Nordic_L_Shaped.jpg" alt="ARC Nordic L Shaped concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic L-Shaped</h3><p>Flexible family seating with a calm Scandinavian design language.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%20L-Shaped%20Sofa." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
-      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="08_ARC_Nordic_Sofa_Bed.jpg" alt="ARC Nordic Sofa Bed concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic Sofa Bed</h3><p>A versatile concept for homes where every square foot matters.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%20Sofa%20Bed." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">CONCEPT DEVELOPED</span><img class="sofa-photo" src="01_ARC_Italia_Signature_Curved_Sofa.jpg" alt="ARC Italia Signature Curved Sofa concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Signature Curved Sofa</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>A soft, sculptural profile with practical proportions for contemporary living rooms.</p><span class="product-status">Digital concept ready · Specifications under review</span><a href="https://wa.me/918169476990?text=Hello%20ARC%2C%20please%20share%20details%20about%20the%20ARC%20Italia%20Signature%20Curved%20Sofa." target="_blank" rel="noopener">ENQUIRE ABOUT THIS DESIGN ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="02_ARC_Italia_Modern_3_Seater.jpg" alt="ARC Italia Modern 3 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Modern 3-Seater</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>A clean-lined everyday sofa with a balanced, contemporary presence.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20Modern%203-Seater%20Sofa." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="03_ARC_Italia_L_Shaped_Sectional.jpg" alt="ARC Italia L Shaped Sectional concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>L-Shaped Sectional</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>A generous modular seating idea for larger family and entertaining spaces.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20L-Shaped%20Sectional." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="04_ARC_Italia_Designer_2_Seater.jpg" alt="ARC Italia Designer 2 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC ITALIA</span><h3>Designer 2-Seater</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>A compact statement piece for smaller apartments and intimate spaces.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Italia%20Designer%202-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="05_ARC_Nordic_3_Seater.jpg" alt="ARC Nordic 3 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic 3-Seater</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>Warm minimalism and relaxed comfort for the modern family home.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%203-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="06_ARC_Nordic_2_Seater.jpg" alt="ARC Nordic 2 Seater concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic 2-Seater</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>A lighter, space-conscious design with simple and timeless lines.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%202-Seater." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="07_ARC_Nordic_L_Shaped.jpg" alt="ARC Nordic L Shaped concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic L-Shaped</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>Flexible family seating with a calm Scandinavian design language.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%20L-Shaped%20Sofa." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
+      <article class="product-card"><div class="product-art nordic-art"><span class="product-tag">IN DEVELOPMENT</span><img class="sofa-photo" src="08_ARC_Nordic_Sofa_Bed.jpg" alt="ARC Nordic Sofa Bed concept visual"></div><div class="product-info"><span class="product-collection">ARC NORDIC</span><h3>Nordic Sofa Bed</h3><button class="product-details-trigger" type="button" data-open-product>VIEW DESIGN DETAILS +</button><p>A versatile concept for homes where every square foot matters.</p><span class="product-status">Design development in progress</span><a href="https://wa.me/918169476990?text=I%27m%20interested%20in%20the%20ARC%20Nordic%20Sofa%20Bed." target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a></div></article>
     </div>
-    <p class="shop-disclaimer">Product visuals are illustrative design placeholders. Designs, dimensions, materials, availability, pricing and production feasibility will be confirmed before any order is accepted.</p>
+    <p class="shop-disclaimer">Product visuals are illustrative concept images, not photographs of stocked or manufacturer-approved products. Designs, dimensions, materials, availability, pricing and production feasibility will be confirmed before any order is accepted.</p>
   </div>
 </section>
 <section class="made-to-order">
@@ -186,6 +225,60 @@
     <div class="made-points"><div><b>01</b>Original design direction</div><div><b>02</b>Dimensions planned for real homes</div><div><b>03</b>Material and finish options</div><div><b>04</b>Manufacturer review before launch</div></div>
   </div>
 </section>
+
+<div class="arc-product-modal" id="arcProductModal" aria-hidden="true">
+ <section class="arc-product-dialog" role="dialog" aria-modal="true" aria-labelledby="arcModalTitle">
+  <button class="arc-product-close" type="button" aria-label="Close product details" data-close-product>&times;</button>
+  <div class="arc-product-visual"><img id="arcModalImage" src="01_ARC_Italia_Signature_Curved_Sofa.jpg" alt="Selected ARC sofa concept"></div>
+  <div class="arc-product-copy">
+   <span class="arc-product-kicker" id="arcModalCollection">ARC ITALIA · DESIGN CONCEPT</span>
+   <h2 id="arcModalTitle">Signature Curved Sofa</h2>
+   <p id="arcModalDescription">A sculptural sofa concept with practical proportions for contemporary living rooms.</p>
+   <div class="arc-detail-label">EXPLORE FINISH DIRECTIONS</div>
+   <div class="arc-colours" role="group" aria-label="Illustrative upholstery colour options">
+    <button class="arc-colour" type="button" style="background:#e7dfd2" data-colour="Ivory Beige" aria-label="Ivory Beige" aria-pressed="true"></button>
+    <button class="arc-colour" type="button" style="background:#b7b0a4" data-colour="Sand Grey" aria-label="Sand Grey" aria-pressed="false"></button>
+    <button class="arc-colour" type="button" style="background:#8b6c55" data-colour="Mocha Brown" aria-label="Mocha Brown" aria-pressed="false"></button>
+    <button class="arc-colour" type="button" style="background:#4b4945" data-colour="Charcoal" aria-label="Charcoal" aria-pressed="false"></button>
+   </div>
+   <p class="arc-selected-colour">Selected finish direction: <strong id="arcSelectedColour">Ivory Beige</strong></p>
+   <div class="arc-detail-label">PRELIMINARY SIZE INFORMATION</div>
+   <div class="arc-dimensions" id="arcModalDimensions">Approx. 2200 W × 900 D × 780 H mm. Preliminary concept dimensions only; manufacturer review and shop drawings required.</div>
+   <p class="arc-selected-colour">These are early design concepts. Final construction, upholstery, dimensions, pricing and availability will be confirmed after manufacturer review. Colour swatches are indicative.</p>
+   <div class="arc-modal-actions"><a id="arcModalEnquire" href="https://wa.me/918169476990" target="_blank" rel="noopener">ENQUIRE ABOUT THIS DESIGN ↗</a><a class="secondary" href="#sofas" data-close-product>BACK TO COLLECTION</a></div>
+  </div>
+ </section>
+</div>
+<script>
+(function(){
+ const modal=document.getElementById('arcProductModal'); if(!modal)return;
+ const image=document.getElementById('arcModalImage'), title=document.getElementById('arcModalTitle'), collection=document.getElementById('arcModalCollection'), desc=document.getElementById('arcModalDescription'), dims=document.getElementById('arcModalDimensions'), enquire=document.getElementById('arcModalEnquire');
+ let lastTrigger=null;
+ function open(card,trigger){
+  lastTrigger=trigger; const name=card.querySelector('h3')?.textContent.trim()||'ARC Furniture Design';
+  const col=card.querySelector('.product-collection')?.textContent.trim()||'ARC FURNITURE';
+  const photo=card.querySelector('.sofa-photo');
+  image.src=photo?.getAttribute('src')||''; image.alt=name+' concept visual';
+  title.textContent=name; collection.textContent=col+' · DESIGN CONCEPT';
+  desc.textContent=card.querySelector('.product-info>p')?.textContent.trim()||'An original ARC furniture concept.';
+  dims.textContent=name==='Signature Curved Sofa'?'Approx. 2200 W × 900 D × 780 H mm; seat height target 430 mm. Preliminary concept dimensions only; manufacturer review and shop drawings required.':'Dimensions are under development and will be published after ergonomic and manufacturer review. No final size or production specification is confirmed yet.';
+  const msg=encodeURIComponent('Hello ARC, I would like to enquire about the '+name+' ('+col+'). Please share the latest design and development details.');
+  enquire.href='https://wa.me/918169476990?text='+msg;
+  modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+  modal.querySelector('.arc-product-close').focus();
+ }
+ function close(){modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastTrigger)lastTrigger.focus()}
+ document.querySelectorAll('[data-open-product]').forEach(btn=>btn.addEventListener('click',()=>open(btn.closest('.product-card'),btn)));
+ modal.querySelectorAll('[data-close-product]').forEach(btn=>btn.addEventListener('click',close));
+ modal.addEventListener('click',e=>{if(e.target===modal)close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))close()});
+ modal.querySelectorAll('[data-colour]').forEach(btn=>btn.addEventListener('click',()=>{
+  modal.querySelectorAll('[data-colour]').forEach(b=>b.setAttribute('aria-pressed','false'));
+  btn.setAttribute('aria-pressed','true');document.getElementById('arcSelectedColour').textContent=btn.dataset.colour;
+ }));
+})();
+</script>
+
 </main>
 <footer class="footer"><div class="wrap footer-grid"><div class="footer-brand"><img src="arc-logo.png" alt="ARC Interiors logo"><p>Designing spaces, defining lifestyles. Thoughtful interiors for the way you live.</p></div><div><h4>QUICK LINKS</h4><a href="index.html">Home</a><a href="index.html#ideas">Design Ideas</a><a href="shop.html">Shop Furniture</a><a href="blog.html">Blog &amp; Ideas</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a></div><div><h4>COLLECTIONS</h4><a href="#collections">ARC Italia</a><a href="#collections">ARC Nordic</a><a href="#sofas">Sofa Collection</a></div><div class="footer-contact"><h4>CONTACT</h4><a href="tel:+918169476990">✆ &nbsp;+91 81694 76990</a><a href="mailto:arcinteriorsconsultancy@gmail.com">✉ &nbsp;arcinteriorsconsultancy@gmail.com</a><a class="btn" href="https://wa.me/918169476990?text=Hello%20ARC%20Interiors%2C%20I%27d%20like%20to%20enquire." target="_blank" rel="noopener">Chat on WhatsApp ↗</a><p>ARC Interiors &amp; Consultancy</p><p class="service-area">Mumbai · Thane · Navi Mumbai</p></div></div><div class="wrap copyright"><span>© <span id="year"></span> ARC Interiors &amp; Consultancy. All rights reserved.</span><span>Designing spaces, defining lifestyles.</span></div></footer>
 <a class="whatsapp" href="https://wa.me/918169476990?text=Hello%20ARC%20Interiors%2C%20I%27d%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="Chat with ARC on WhatsApp">✆</a>
