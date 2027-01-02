@@ -157,7 +157,7 @@
 .arc-product-dialog{position:relative;width:min(980px,100%);max-height:min(88vh,850px);overflow:auto;background:#f8f6f1;display:grid;grid-template-columns:1.05fr .95fr;box-shadow:0 30px 90px #0005}
 .arc-product-close{position:absolute;z-index:2;right:14px;top:12px;width:40px;height:40px;border:0;border-radius:50%;background:#fff;color:#302b25;font-size:25px;cursor:pointer}
 .arc-product-visual{min-height:510px;background:#e8e1d7;display:flex;align-items:center;justify-content:center}
-.arc-product-visual img{width:100%;height:100%;max-height:650px;object-fit:contain;mix-blend-mode:multiply}
+.arc-gallery{width:100%;height:100%;min-height:510px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;gap:12px}.arc-gallery>img{width:100%;height:420px;max-height:calc(72vh - 90px);object-fit:contain;mix-blend-mode:multiply}.arc-gallery-thumbs{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}.arc-gallery-thumbs button{width:68px;height:58px;padding:3px;border:1px solid #cfc5b8;background:#f8f6f1;cursor:pointer}.arc-gallery-thumbs button.active{border:2px solid #927553}.arc-gallery-thumbs img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
 .arc-product-copy{padding:54px 42px 38px}
 .arc-product-kicker{font-size:9px;letter-spacing:2px;color:#927553;font-weight:700}
 .arc-product-copy h2{font:400 38px/1.12 Georgia,serif;color:#302b25;margin:12px 0}
@@ -229,7 +229,7 @@
 <div class="arc-product-modal" id="arcProductModal" aria-hidden="true">
  <section class="arc-product-dialog" role="dialog" aria-modal="true" aria-labelledby="arcModalTitle">
   <button class="arc-product-close" type="button" aria-label="Close product details" data-close-product>&times;</button>
-  <div class="arc-product-visual"><img id="arcModalImage" src="01_ARC_Italia_Signature_Curved_Sofa.jpg" alt="Selected ARC sofa concept"></div>
+  <div class="arc-product-visual"><div class="arc-gallery"><img id="arcModalImage" src="ARC_Italia_Signature_Curved_Front_View.jpg" alt="Signature Curved Sofa front view"><div class="arc-gallery-thumbs" id="arcGalleryThumbs" aria-label="Product views"><button type="button" data-gallery-image="ARC_Italia_Signature_Curved_Front_View.jpg" aria-label="Front view" class="active"><img src="ARC_Italia_Signature_Curved_Front_View.jpg" alt=""></button><button type="button" data-gallery-image="ARC_Italia_Signature_Curved_Side_View.jpg" aria-label="Side view"><img src="ARC_Italia_Signature_Curved_Side_View.jpg" alt=""></button><button type="button" data-gallery-image="ARC_Italia_Signature_Curved_Rear_View.jpg" aria-label="Rear view"><img src="ARC_Italia_Signature_Curved_Rear_View.jpg" alt=""></button><button type="button" data-gallery-image="ARC_Italia_Signature_Curved_Angled_View.jpg" aria-label="Angled view"><img src="ARC_Italia_Signature_Curved_Angled_View.jpg" alt=""></button></div></div></div>
   <div class="arc-product-copy">
    <span class="arc-product-kicker" id="arcModalCollection">ARC ITALIA · DESIGN CONCEPT</span>
    <h2 id="arcModalTitle">Signature Curved Sofa</h2>
@@ -252,13 +252,13 @@
 <script>
 (function(){
  const modal=document.getElementById('arcProductModal'); if(!modal)return;
- const image=document.getElementById('arcModalImage'), title=document.getElementById('arcModalTitle'), collection=document.getElementById('arcModalCollection'), desc=document.getElementById('arcModalDescription'), dims=document.getElementById('arcModalDimensions'), enquire=document.getElementById('arcModalEnquire');
+ const image=document.getElementById('arcModalImage'), thumbs=document.getElementById('arcGalleryThumbs'), title=document.getElementById('arcModalTitle'), collection=document.getElementById('arcModalCollection'), desc=document.getElementById('arcModalDescription'), dims=document.getElementById('arcModalDimensions'), enquire=document.getElementById('arcModalEnquire');
  let lastTrigger=null;
  function open(card,trigger){
   lastTrigger=trigger; const name=card.querySelector('h3')?.textContent.trim()||'ARC Furniture Design';
   const col=card.querySelector('.product-collection')?.textContent.trim()||'ARC FURNITURE';
   const photo=card.querySelector('.sofa-photo');
-  image.src=photo?.getAttribute('src')||''; image.alt=name+' concept visual';
+  image.src=photo?.getAttribute('src')||''; image.alt=name+' concept visual'; const isSignature=name==='Signature Curved Sofa'; thumbs.style.display=isSignature?'flex':'none'; thumbs.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('active',i===0)); if(isSignature){image.src='ARC_Italia_Signature_Curved_Front_View.jpg';image.alt=name+' front view';}
   title.textContent=name; collection.textContent=col+' · DESIGN CONCEPT';
   desc.textContent=card.querySelector('.product-info>p')?.textContent.trim()||'An original ARC furniture concept.';
   dims.textContent=name==='Signature Curved Sofa'?'Approx. 2200 W × 900 D × 780 H mm; seat height target 430 mm. Preliminary concept dimensions only; manufacturer review and shop drawings required.':'Dimensions are under development and will be published after ergonomic and manufacturer review. No final size or production specification is confirmed yet.';
@@ -268,7 +268,7 @@
   modal.querySelector('.arc-product-close').focus();
  }
  function close(){modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastTrigger)lastTrigger.focus()}
- document.querySelectorAll('[data-open-product]').forEach(btn=>btn.addEventListener('click',()=>open(btn.closest('.product-card'),btn)));
+ thumbs.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{image.src=btn.dataset.galleryImage;image.alt=title.textContent+' '+btn.getAttribute('aria-label').toLowerCase();thumbs.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b===btn));})); document.querySelectorAll('[data-open-product]').forEach(btn=>btn.addEventListener('click',()=>open(btn.closest('.product-card'),btn)));
  modal.querySelectorAll('[data-close-product]').forEach(btn=>btn.addEventListener('click',close));
  modal.addEventListener('click',e=>{if(e.target===modal)close()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))close()});
